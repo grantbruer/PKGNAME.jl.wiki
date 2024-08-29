@@ -1,6 +1,8 @@
-## Usage
+# Usage
 
 Press the "Use this template" button on the main page of this repo. That will let you create a new repo with the same files as this one.
+
+## Important customizations
 
 Once you've created a new repo, you'll need to modify it so it is a separate Julia package from this one. For this, I use `sed`.
 
@@ -56,3 +58,13 @@ The repository might not be named the same as the Julia package. Let's say you f
 ```shell
 find . -type f -not -path "./.git/*" -exec sed -i -e 's/\/CoolJuliaPackage.jl/\/repositoryname/g' '{}' \;
 ```
+
+## Less important customizations
+
+These customizations should come naturally while developing your package, so I deem them less important than the ones above which will keep the nice features of this repo working.
+
+1. Update the paragraph near the top of the README with a description of what your package does.
+2. Update the files in the `src` folder with a Julia package of your own.
+3. Update `Project.toml` with your own package's dependencies' information.
+3. Update the files in the `test` folder to test your Julia package.
+4. Update examples in the `examples` folder with your own examples.
