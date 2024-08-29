@@ -22,24 +22,37 @@ e=`julia -e "import UUIDs; println(UUIDs.uuid4())"`
 
 Replace PKGNAME.jl's UUID with the one you choose.
 ```shell
-find . -type f -exec sed -i -e 's/00000000-0000-0000-0000-123456789010/$e/g' '{}' \;
+find . -type f -not -path "./.git/*" -exec sed -i -e 's/00000000-0000-0000-0000-123456789010/$e/g' '{}' \;
 ```
 
 ### Set author name and address.
 
 The default author name is the typical name "Grant Bruer", but you may want to change that to something like "Different Person".
 ```shell
-find . -type f -exec sed -i -e 's/Grant Bruer/Different Person/g' '{}' \;
+find . -type f -not -path "./.git/*" -exec sed -i -e 's/Grant Bruer/Different Person/g' '{}' \;
 ```
 
 Similarly, the default author email address may need to be changed as well.
 ```shell
-find . -type f -exec sed -i -e 's/gbruer15@gmail.com/differentperson11@mymail.com/g' '{}' \;
+find . -type f -not -path "./.git/*" -exec sed -i -e 's/gbruer15@gmail.com/differentperson11@mymail.com/g' '{}' \;
 ```
 
 ### Set repository owner.
 
-You may want to change the username for the repository owner. The default is a classic "gbruer15".
+You may want to change the username for the repository owner, which affects the GitHub links. The default is a classic "gbruer15".
 ```shell
-find . -type f -exec sed -i -e 's/gbruer15/differentperson232/g' '{}' \;
+find . -type f -not -path "./.git/*" -exec sed -i -e 's/gbruer15/differentperson232/g' '{}' \;
+```
+
+But wait! The new author's email may be "gbruer15" while the owner is a different username. In that case, do this series of replacements to replace the owner without replacing the email.
+```shell
+find . -type f -not -path "./.git/*" -exec sed -i -e 's/github.com\/gbruer15/github.com\/differentperson232/g' '{}' \;
+find . -type f -not -path "./.git/*" -exec sed -i -e 's/gbruer15.github.io/differentperson232.github.io/g' '{}' \;
+```
+
+### Set repository name.
+
+The repository might not be named the same as the Julia package. Let's say you followed the commands above to set the Julia package name to "CoolJuliaPackage". Let's say the repository is called "repositoryname".
+```shell
+find . -type f -not -path "./.git/*" -exec sed -i -e 's/\/CoolJuliaPackage.jl/\/repositoryname/g' '{}' \;
 ```
