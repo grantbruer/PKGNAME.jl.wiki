@@ -2,6 +2,8 @@
 
 Press the "Use this template" button on the main page of this repo. That will let you create a new repo with the same files as this one.
 
+First, you'll probably want to replace the LICENSE file.
+
 ## Important customizations
 
 Once you've created a new repo, you'll need to modify it so it is a separate Julia package from this one. For this, I use `sed`.
