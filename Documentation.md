@@ -59,6 +59,7 @@ find . -type f -not -path "./.git/*" -exec sed -i -e 's/gbruer15.github.io/diffe
 The repository might not be named the same as the Julia package. Let's say you followed the commands above to set the Julia package name to "CoolJuliaPackage". Let's say the repository is called "repositoryname".
 ```shell
 find . -type f -not -path "./.git/*" -exec sed -i -e 's/\/CoolJuliaPackage.jl/\/repositoryname/g' '{}' \;
+find . -type f -not -path "./.git/*" -exec sed -i -e 's/src\/repositoryname/src\/CoolJuliaPackage.jl/g' '{}' \;
 ```
 
 ## Less important customizations
