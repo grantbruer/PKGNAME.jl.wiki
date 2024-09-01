@@ -26,7 +26,7 @@ e=`julia -e "import UUIDs; println(UUIDs.uuid4())"`
 
 Replace PKGNAME.jl's UUID with the one you choose.
 ```shell
-find . -type f -not -path "./.git/*" -exec sed -i -e 's/00000000-0000-0000-0000-123456789010/$e/g' '{}' \;
+find . -type f -not -path "./.git/*" -exec sed -i -e "s/00000000-0000-0000-0000-123456789010/$e/g" '{}' \;
 ```
 
 ### Set author name and address.
