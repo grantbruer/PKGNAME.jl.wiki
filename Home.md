@@ -62,6 +62,19 @@ find . -type f -not -path "./.git/*" -exec sed -i -e 's/\/CoolJuliaPackage.jl/\/
 find . -type f -not -path "./.git/*" -exec sed -i -e 's/src\/repositoryname/src\/CoolJuliaPackage.jl/g' '{}' \;
 ```
 
+## Remove extensions
+
+If you don't want extensions in your package, you should delete the `ext` folder and remove all references to extensions in the package.
+
+These files require modification to remove extensions:
+
+- `src/CoolPackageName.jl`
+- `README.md`
+- `makefile`
+- `docs/make.jl
+- `docs/src/index.md`
+- `test/runtests.jl`
+
 ## Less important customizations
 
 These customizations should come naturally while developing your package, so I deem them less important than the ones above which will keep the nice features of this repo working.
