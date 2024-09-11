@@ -71,7 +71,7 @@ These files require modification to remove extensions:
 - `src/CoolPackageName.jl`
 - `README.md`
 - `makefile`
-- `docs/make.jl
+- `docs/make.jl`
 - `docs/src/index.md`
 - `test/runtests.jl`
 
