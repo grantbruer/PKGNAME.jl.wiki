@@ -74,6 +74,7 @@ These files require modification to remove extensions:
 - `docs/make.jl`
 - `docs/src/index.md`
 - `test/runtests.jl`
+- `examples/simple-usage/main.jl`
 
 ## Less important customizations
 
