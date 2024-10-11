@@ -69,6 +69,7 @@ If you don't want extensions in your package, you should delete the `ext` folder
 These files require modification to remove extensions:
 
 - `src/CoolPackageName.jl`
+- `Project.toml`
 - `README.md`
 - `makefile`
 - `docs/make.jl`
