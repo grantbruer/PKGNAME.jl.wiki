@@ -84,5 +84,6 @@ These customizations should come naturally while developing your package, so I d
 1. Update the paragraph near the top of the README with a description of what your package does.
 2. Update the files in the `src` folder with a Julia package of your own.
 3. Update `Project.toml` with your own package's dependencies' information.
-3. Update the files in the `test` folder to test your Julia package.
-4. Update examples in the `examples` folder with your own examples.
+4. Update the files in the `test` folder to test your Julia package.
+5. Update examples in the `examples` folder with your own examples.
+6. Update `CHANGELOG.md` with your own changes and versions.
